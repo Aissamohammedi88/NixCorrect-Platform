@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NixCorrect — autocorrecteur avec dictée et voix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">Nix<span>Correct</span></div>
+    <div class="tag">plateforme d'autocorrection — dictée micro, voix humaine, français · anglais · darija</div>
+  </div>
+  <div class="chips">
+    <span class="chip" id="chipHealth">…</span>
+    <span class="chip" id="chipSR">…</span>
+    <span class="chip" id="chipLang">langue : —</span>
+  </div>
+</header>
+
+<div class="bar">
+  <label>langue
+    <select id="lang">
+      <option value="auto" selected>détection auto</option>
+      <option value="fr">français</option>
+      <option value="en">anglais</option>
+      <option value="darija">darija (arabe marocain)</option>
+    </select>
+  </label>
+  <button id="btnListen" class="primary big">🎙 DICTÉE — écouter et écrire</button>
+  <label class="ck"><input type="checkbox" id="ckAutoFix" checked> corriger en direct pendant la dictée</label>
+  <label class="ck"><input type="checkbox" id="ckAutoSay" checked> 🔊 lire chaque correction à voix haute</label>
+  <div class="spacer"></div>
+  <select id="voice"><option value="">🔊 voix auto (la plus humaine)</option></select>
+  <button id="btnFix" class="good">✓ Corriger le texte</button>
+  <button id="btnSay" class="warn">🔊 Lire</button>
+  <button id="btnClear">🗑</button>
+</div>
+
+<div id="listenbar" class="listenbar hidden">
+  <span class="recdot"></span><b id="listenState">dictée à l'écoute…</b>
+  <span id="interim" class="interim"></span>
+</div>
+
+<main>
+  <section class="editor">
+    <h2>✍️ ton texte (dicté au micro ou tapé)</h2>
+    <textarea id="txt" spellcheck="false" placeholder="Parle dans le micro, ou tape ici…&#10;&#10;Exemples :&#10;« bonjor je mapelle amine et je v a l ecole »&#10;« i belev taht this is corect »&#10;« salam khoya labas chokran »"></textarea>
+    <div class="stats">
+      <span id="stWords">0 mot</span>
+      <span id="stCorr">0 correction</span>
+      <span id="stSpeed">—</span>
+    </div>
+  </section>
+  <section class="side">
+    <h2>🧠 corrections <button id="btnApply" class="good small hidden">✓ tout appliquer au texte</button></h2>
+    <div id="cards" class="cards"><div class="empty">les corrections s'affichent ici, avec la raison de chaque changement</div></div>
+  </section>
+</main>
+
+<footer>
+  <b>Comment ça marche.</b> Le moteur de correction tourne <b>en Python sur ta machine</b> (dictionnaires de
+  fréquence + correcteur de Norvig à distance d'édition + règles de grammaire, ponctuation, élisions) — rien
+  n'est envoyé ailleurs que le texte tapé à ton propre serveur local. La <b>dictée</b> utilise le micro via le
+  moteur vocal du navigateur (Chrome/Edge recommandés ; autorise le micro), la <b>voix</b> utilise les voix
+  neurales du système (marquées ✨). Le <b>darija arabizi</b> (« salam khoya labas ») est converti en script
+  arabe ; écris ou dicte en lettres arabes pour la meilleure précision.
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+# NixCorrect — dictionnaire français (ordre = fréquence décroissante, chargé par le moteur)
+# mots courants
+le la les un une des et est en que qui dans pour pas sur plus avec sans sous ce cette ces son ses leur leurs
+nous vous ils elles je tu il elle on me te se lui y a à où dont lequel laquelle au aux du de dès dès mais donc
+or ni car ne comme quand si tout tous toute toutes autre autres même mêmes aussi très peu beaucoup trop bien
+mal encore déjà toujours jamais souvent parfois ici là hors chez vers entre devant derrière dessus dessous dehors
+puis alors ainsi afin parce pourquoi comment quoi rien personne quelqu'un chose fois coup lieu part reste reste
+fait faire fais font faisait fera seront était étaient été être suis es sommes sois soyez serai serais serait
+avoir ai as avons avez ont aura aurai aurait avais avait eu eus aller vais vas va allons allez allait irai ira
+aller allé allée allées allés viens vient venons viennent viendra viendrait venir venu venue veux veut voulons
+veulent vouloir voulu voudrai voudrait peux peuvent pouvoir puisse pourrai pourrait pouvais pouvait dois doivent
+devoir dû devrai devrait disons dis disent dit dire dirent disait dira dirai savoir sais sait savons savent
+savoir su savait saura prends prenez prend prendre pris prenait prendra prendre tiens tient tenir tenu tiendra
+trouve trouve trouver trouvé trouve pense penser pense pensé pense pensez crois croire crois cru croit sait
+connais connaît connaître connu connais vois voit voir vu voyait verrai voira mets mettre mise mettait mettra
+parle parler parlé parle parles parle parlons parle donne donner donné donne donnes donne demande demander
+demandé demande demandes demande répond répondre répondu réponds répond répond passe passer passé passe passes
+passe reste rester resté reste restes reste arrive arriver arrivé arrive arrives arrive attend attendre attendu
+attend attends attend attends cherche chercher cherché cherche cherches cherche écoute écouter écouté écoute
+aide aider aidé aide aides aide travaille travailler travaillé travaille travailles travail appelle appeler
+appelé appelle appelles appelle m'appelle t'appelle s'appelle s'appellent commence commencer commencé commence
+commences commence finit finir fini finit finis finit comprendre compris comprends comprend comprendre perd
+perdu perdre perd perds perdre gagne gagné gagner gagne gagnes gagner écris écrire écrit écris écrits écrire
+lis lire lu lis lisez lit lisons ouvre ouvrir ouvert ouvre ouvres ouvre ferme fermer fermé ferme fermes ferme
+regarde regarder regardé regarde regardes regarde écoutez répétez répéter répète répètes répète explique
+expliquer expliqué explique expliques explique utilise utiliser utilisé utilise utilises utilise achète acheter
+acheté achète achètes achète mange manger mangé mange manges mange bois boire bu bois boit boit boivent dors
+dormir dormi dors dort dort couche coucher couché couche lève lever levé lève lèves lève assis assoir s'assoit
+debout fatigué fatiguée fatigues content contents contente contentes heureux heureuse heureuses triste tristes
+fâché fâchée fâchées énervé énervée énervées calme calmes doux douce douces fort forte forts faible faibles
+chaud chaude chaudes froid froide froides chaud chauds beau belle beaux belles joli jolie jolies moche moches
+grand grande grands grandes petit petite petits petites long longue longs longues court courte courts courtes
+gros grosse gros grosses mince minces jeune jeunes vieux vieille vieilles vieillir nouveau nouvelle nouveaux
+nouvelles ancien ancienne anciens anciennes bon bonne bons bonnes mauvais mauvaise mauvaises vrai vraie vrais
+vraies faux fausse fausses facile facile difficiles difficile dur dure durs dures rapide rapide rapides lent
+lente lents lentes cher chère chers chères bon marché gratuit gratuite gratuits gratuites plein pleine pleins
+pleines vide vides propre propres sale sales nette nettes lisse lisses riche riches pauvres pauvre important
+importante importants importantes possible impossible nécessaire nécessaires vrai vrai faux vrai
+jour jours matin matin soir soir nuit nuit semaine semaines lundi mardi mercredi jeudi vendredi samedi dimanche
+mois janvier février mars avril mai juin juillet août septembre octobre novembre décembre année années an ans
+hier aujourd'hui demain après-demain avant-hier heure heures minute minutes seconde secondes temps moment
+instant matinée soirée journée nuitée midi minuit saison saisons printemps été automne hiver été
+maison maisons appartement appartement chambre chambres cuisine cuisines salle bains salon salon jardin jardins
+garage garage étage étages porte portes fenêtre fenêtres mur murs sol sol toit toits escalier escaliers lit
+lits table tables chaise chaises canapé canapés fauteuil fauteuils armoire armoires placard placards tiroir
+tiroirs lampe lampes miroir miroirs tapis tapis rideau rideaux télévision télé frigo frigo cuisinière four
+fours douche douches baignoire baignoire lavabo lavabo robinet robinets clé clés serrurier savon savon
+serviette serviettes drap draps oreiller oreillers couverture couvertures poubelle poubelles balai balais
+aspirateur aspirateur machine laver laverie laverie
+famille familles père mère parents papa maman frère sœurs sœur frères fils fille filles enfant enfants bébé
+bébés grand-père grand-mère grands-parents oncle oncles tante tantes cousin cousine cousins cousines neveu
+nièce neveux nièces mari femme épouse époux fiancé fiancée copain copains copine copines ami amis amie amies
+voisin voisins voisin voisine voisines collègue collègues patron patronne chef chefs employé employés
+garçon garçons homme hommes femme femmes monsieur madame mademoiselle messieurs mesdames nom prénom surnom
+âge âges anniversaire anniversaires mariage mariages divorce naissance mort vie décès famille
+corps corps tête têtes cheveux cheveux œil yeux oreille oreilles nez nez bouche bouches dent dents lèvre
+lèvres cou cous visage visages joue joues front menton barbe moustache épaule épaules bras bras main mains
+doigt doigts pouce pouce ongle ongles poitrine ventre ventre dos jambes jambe genou genoux pied pieds cheville
+peau peau sang sang os muscles muscle cœur cœurs poumon poumons estomac cerveau cerveaux voix voix
+nourriture nourriture repas repas petit-déjeuner déjeuner dîner dîner souper goûter pain pains eau eaux
+lait laits café cafés thé thés jus sucres sucre sel poivre poivres vin bière bières boisson boissons
+viande viandes poulet poulets bœuf porc agneau poisson poissons crevette crevettes œuf œufs fromage fromages
+beurre beurre yaourt yaourt riz pâtes pâtes soupe soupes salade salades légume légumes carotte carottes
+tomate tomates pomme terre pommes oignon oignons ail salades champignon champignons fruit fruits pomme pommes
+poire poires banane bananes orange oranges raisin raisins fraise fraises citron citrons pastèque pêche pêches
+gâteau gâteaux tarte tartes glace glaces chocolat chocolats bonbon bonbons biscuit biscuits gâteau
+école écoles classe classes professeur professeurs professeure maître maîtresse élève élèves étudiant
+étudiants étudiante étudiantes cahier cahiers livre livres crayon crayons stylo stylos gomme gomme règle
+règles sac sacs cartable cartable devoir devoirs leçon leçons cours examen examens note notes récréation
+cantine cantine université universités lycée lycées collège collèges diplôme diplômes leçon
+travail travail travail travails bureau bureaux usine usines entreprise entreprises société sociétés réunion
+réunions salaire salaires patron patronne client clients clientèle projet projets rapport rapports contrat
+contrats ordinateur ordinateurs portable portables écran écrans clavier clavier souris souris imprimante
+imprimantes téléphone téléphones portable mail mails email emails internet wifi dossier dossiers fichier
+fichiers réunion réunion
+ville villes village villages rue rues avenue avenues boulevard boulevards place places route routes autoroute
+autoroutes gare gares aéroport aéroports station stations arrêt arrêts bus bus métro métro train trains
+vélo vélos voiture voitures avion avions bateau bateaux taxi taxis ticket tickets billet billets voyage
+voyages vacances vacances hôtel hôtels restaurant restaurants café cafés supermarché supermarchés magasin
+magasins marché marchés boulangerie boulangeries pharmacie pharmacies hôpital hôpitaux banque banques église
+mosquée mosquées synagogue temple mairie mairies poste police policier policiers pompier pompiers
+argent argent euro euros centime centimes francs francs prix prix cher chère chers chères
+paiement paiement carte bancaire billets pièces pièce monnaie monnaie crédit crédit banque compte comptes
+bancaire banque
+couleur couleurs rouge rouges bleu bleus bleue bleues vert verts verte vertes jaune jaunes orange noir noirs
+noire noires blanc blanches blanc blanche blanches gris grise grises rose roses violet violette marron marron
+coton coton laine laine soie soie cuir cuir
+mot mots phrase phrases lettre lettres question questions réponse réponses histoire histoires exemple exemples
+raison raisons idée idées problème problèmes solution solutions part partie parties chose choses objet objets
+numéro numéro numéro numéros nom noms prénom prénom
+moins presque selon selon pendant depuis depuis malgré durant contre parmi chez vers vers
+autre autres chaque quelques plusieurs certaine certains certain certaines sûrement peut-être peut-être
+aujourd'hui maintenant bientôt enfin soudain alors donc ensuite après avant pendant toujours jamais rarement
+nulle part partout ailleurs quelque part
+suis assis debout là-bas ici-bas quelque chose quelqu'un personne rien nulle part
+merci merci s'il vous plaît plaît pardon excusez-moi excuse-moi salut salut bonjour bonjour bonsoir bonsoir
+au revoir revoir à bientôt bientôt à demain demain oui oui non non si si peut-être oui
+politesse politesse
+parce que cependant pourtant néanmoins toutefois d'ailleurs en fait c'est-à-dire c'est-à-dire par exemple
+certainement probablement sûrement peut-être évidemment normalement heureusement malheureusement enfin
+d'abord ensuite enfin d'abord d'abord puis enfin
+n'importe n'importe quels quelles quel quel quelle quelles dont où où lorsque lorsque
+français français anglais anglais espagnol espagnol allemand allemand italien italien arabe arabe darija
+darija marocain marocaine marocains marocaines france maroc tunisie algérie canada belgique suisse
+paris marseille lyon toulouse casablanca rabat marrakech fès tanger agadir
+# contractions et expressions courantes
+c'est n'est s'est qu'il qu'elle s'il qu'a d'accord j'ai t'ai l'a l'é l'es d'un d'une l'un l'une qu'un qu'une
+jusqu'à aujourd'hui quelqu'un quelque chose quelques-uns quelques-unes peut-être parce que tout de suite
+de plus en plus il y a il n'y a c'est-à-dire ça va ça-va va-t'en n'y puisqu'à
+étais étais était étions étiez étaient serons serez seront serais serait seraient sois soyons soyez fus fusses
+fûmes fûtes furent serai seras sera serons serez seront
+# verbes courants formes
+aime aime aimer aimé aimes aimons aimez aiment aimait aimera aimerais aimé
+adore adore adorer adoré déteste détester détesté préfère préférer préféré voudrais aimerais devrais
+faut faudrait fallait falloir suffir suffit suffit
+partir partis parti partis partent partait partir pars sort sortir sorti sortis sortent rentre rentrer rentré
+retourne retourner retourné monte monter monté descend descendre descendu entre entrer entré tombe tomber
+tombé tombera né née nés nées mort morts vivre vit vécu vivons vivez vivent vivait vivra vieillit change
+changer changé voyage voyager voyagé visite visiter visité achète acheté payer payé paie coût coûte coûter
+coûte coûtera coûterait vaut valoir valu vaut vaudrait
+marche marcher marché marche marches marchent courir couru cours court courent nage nager nageé nage
+vole voler volé conduit conduire conduit conduis conduisent conduite conduira conduite roule rouler roulé
+voyage
+peux pouvez peuvent pu pourrai pourrait pouvait pouvoir voulez vouloir veux veut voulait voudrait
+comprends comprendre compris comprenait comprendront comprend connais connaître connu connaît connaissait
+sais savoir su sait savait saura savent
+pense penser pense pensais pensera penser crois croire crois croyais croira croit croient
+espère espérer espéré espère espérais craint craindre craignais peur peur
+rêve rêver rêvé rêve rêves rêve envie envie besoin besoins besoin besoin nécessaire
+# adjectifs qualificatifs, adverbes
+vrais vraiment réellement évidemment seulement uniquement également aussi aussi surtout notamment exactement
+précisément parfaitement totalement complètement entièrement absolument complètement vraiment vraiment
+gentil gentille gentils gentilles méchant méchante méchants méchantes sérieux sérieuse sérieux sérieuses
+drôle drôles amusant amusante amusants amusantes ennuyeux ennuyeuse ennuyeux ennuyeuses intéressant
+intéressante intéressants intéressantes curieux curieuse curieux curieuses timide timides courageux
+courageuse courageux courageuses fort forts forte fortes faible faibles doucement lentement rapidement
+vite vite lentement tranquillement calmement bruyamment fort fort doucement doucement
+# pronoms démonstratifs relatifs interrogatifs
+celui celle ceux celles ceci cela ça celle-ci celle-là celui-ci celui-là quel quelle quels quelles
+quoi dont où lequel laquelle lesquels lesquelles mien tien sien nôtre vôtre leur mienne tienne
+# nombres
+zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize vingt trente
+quarante cinquante soixante soixante-dix quatre-vingts quatre-vingt-dix cent cents mille millions milliard
+premier première premiers premières deuxième troisième quatrième cinquième sixième septième huitième
+neuvième dixième dernier dernière derniers dernières
+# mots dictée / conversations
+maghreb maghrébine maghrébin marocain marocaine de la mer montagne montagnes désert déserts plage plages
+météo météo temps temps pluie pluies neige vent vent soleil soleil lune lune étoile étoiles ciel ciel nuage
+nuages orage orages tonnerre éclair éclaircisses beau temps
+médecin médecins docteur docteur infirmière infirmières infirmier pharmacien pharmacien médicament
+médicaments maladie malades malade grippe grippe fièvre fièvres toux toux douleur douleurs maux tête
+médecine médecine opération opération guérir guéri malade hopital dentiste dentiste examen
+santé santé sport sports football football basket-basket natation natation course course match matchs
+équipe équipes joueur joueurs joueurs joueuse joueuses but buts point points gagner perdu match
+musique musiques chanson chansons chanteur chanteurs chanteuse chanteuses danser danser danse film films
+cinéma cinéma théâtre théâtre spectacle spectacles concert concerts acteur acteurs actrice actrices
+jeu jeux jouer jouer joueur joueurs jouets jouet jouet jouet
+amis ami copains copines chérit chérit aime aime aimez aimons aiment
+# misc dictation stopwords forms
+ai as a avons avez ont avait avaient aura auront aurait eu avons eu eues eue
+me te se nous vous lui leur y en moi toi soi eux elles mienne tienne sienne nôtre vôtre leur leurs
+quel quels quelle quelles dont où lorsque puisqu depuis depuis avant après pendant
+ça ceci cela celui celle ceux celles ça y est va vient part prends donne dis vois veux peux sais fais dis
+dis-le dis-lui vas-y allons-y allez-y j'y m'y t'y n'y c'y
+l'école leçons d'école l'histoire d'histoire l'argent l'eau de l'eau du pain de la mer au revoir s'il
+plait plaît excusez d'accord bien sûr sûr sûre n'est-ce pas est-ce qu'est-ce qui qu'est-ce que n'est
+c'est-à-dire aujourd'hui après-demain avant-hier grand-mère grand-père petits-enfants belle-mère beau-père
+beau-frère belle-sœur belle-fille demi-frère demi-sœur

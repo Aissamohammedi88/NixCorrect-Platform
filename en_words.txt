@@ -1,0 +1,134 @@
+# NixCorrect — English dictionary (order = decreasing frequency, loaded by the engine)
+# core words
+the be to of and a in that have I it for not on with he as you do at this but his by from they we say her she
+or an will my one all would there their what so up out if about who get which go me when make can like time
+no just him know take people into year your good some could them see other than then now look only come its
+over think also back after use two how our work first well way even new want because any these give day most
+us is are was were been has had did having may should could would must shall might going gone went take took
+taken make made making get got getting got say said says say see saw seen seeing look looked looking come came
+coming want wanted wanting use used using find found finding give gave given giving tell told telling ask
+asked asking need needed needing feel felt feeling try tried trying leave left leaving call called calling
+start started starting keep kept keeping begin began beginning show showed shown talking talked talk turn
+turned turning help helped helping play played playing run ran running move moved moving live lived living
+believe believed believing hold held holding bring brought bringing happen happened happening write written
+writing wrote provide sit sat sitting stand stood standing lose lost losing pay paid paying meet met meeting
+include include learn learned learning speak spoke spoken speaking read read reading spend spent spending
+understand understood understand watch watched watching follow followed following stop stopped stopping create
+created creating buy bought buying sell sold selling send sent sending build built building stay stayed staying
+eat ate eating drink drank drinking sleep slept sleeping wake woke waking walk walked walking drive driven
+driving travel traveled traveling dance danced dancing sing sang sung swim swam swimming fly flew flying
+fall fell falling break broke broken think thought thinking know knew knowing mean meant meaning
+the a an and or but so because although though while however therefore moreover besides anyway also too very
+really quite just only even still yet already always never sometimes often usually rarely seldom now then
+today tomorrow yesterday tonight morning afternoon evening night week month year day hour minute second
+early late soon later ago before after during since until till when whenever where wherever why how what
+which who whom whose whether that this these those here there everywhere somewhere anywhere nowhere
+i me my mine myself you your yours yourself he him his himself she her hers herself it its itself we us our
+ours ourselves they them their theirs themselves everyone somebody nobody anybody someone anyone no one
+something anything nothing everything each every all both few many much more most other another such own same
+# verbs auxiliary modal
+am is are was were be been being have has had do does did can could may might must shall should will would
+ought need dare used
+# common nouns
+time year people way day man woman thing life child world school state family student group country problem
+hand part place case week company system program question work government number night point home water room
+mother father area money story fact month lot right study book eye job word business issue side kind head
+house service friend father power hour game line end member law car city community name president team minute
+idea body information back parent face others level office door health person art war history party result
+change morning reason research girl guy moment air teacher force education foot boy age policy process music
+market sense nation plan college interest death experience effect use class control care field development
+role effort rate heart drug show leader light voice wife police mind price report decision son view
+relationship town road arm value study action campaign difference door hospital north love support technology
+receiving community director position player record space ground form event official matter center couple site
+project activity star table need court oil situation cost industry figure street image phone data picture
+practice piece land product doctor wall patient worker news test movie north love support technology
+water window fish dog cat bird horse tree plant food milk bread coffee tea sugar salt meat chicken beef rice
+fruit apple orange banana grape lemon strawberry tomato potato carrot onion egg cheese butter bread cake
+ice cream chocolate candy cookie breakfast lunch dinner supper snack meal plate cup glass bottle knife fork
+spoon napkin kitchen bathroom bedroom garden garage yard fence stairs floor roof wall ceiling door window
+table chair sofa couch desk bed pillow blanket sheet towel soap shampoo mirror lamp carpet vacuum laundry
+clothes shirt pants dress skirt jacket coat shoes socks hat scarf gloves belt glasses wallet purse bag box
+paper pen pencil book notebook page letter word sentence paragraph story poem song movie show game toy ball
+doll puzzle gift present card letter envelope stamp package mail phone email computer laptop tablet keyboard
+mouse screen printer internet website password account file folder document report project meeting boss
+employee manager office desk company business customer money dollar cent price cost payment bill receipt
+credit bank account cash coin card loan tax salary wage job work career profession doctor nurse teacher
+student professor class lesson homework test exam grade school university college high school campus library
+classroom desk chair textbook pencil notebook backpack lunch playground recess subject math science history
+geography art music physical education language english french spanish german arabic darija
+street avenue road highway bridge sidewalk traffic light car bus train plane airport station ticket luggage
+travel vacation hotel restaurant menu waiter waitress bill tip food order coffee shop market store mall shop
+price sale discount money change bank machine city town village country world earth sun moon star sky cloud
+rain snow wind storm thunder lightning weather forecast temperature degree hot cold warm cool dry wet
+season spring summer fall winter holiday birthday wedding funeral anniversary vacation trip journey
+morning sunrise sunset noon midnight hour clock watch time
+# family / people
+mother father mom dad sister brother daughter son grandmother grandfather grandchildren aunt uncle cousin
+niece nephew husband wife partner boyfriend girlfriend friend neighbor colleague boss classmate roommate
+baby child children teenager adult man woman boy girl person people family relative marriage divorce birth
+death life love friendship relationship
+# adjectives
+good great bad terrible awesome nice kind rude funny boring interesting exciting amazing wonderful horrible
+beautiful pretty handsome ugly cute adorable happy sad angry upset excited nervous scared afraid worried
+confident proud shy brave smart intelligent stupid clever wise wise foolish lazy hard-working busy tired
+sleepy hungry thirsty sick healthy strong weak big small little huge tiny tall short long wide narrow
+heavy light fast slow quick early late new old young modern ancient cheap expensive free rich poor famous
+clean dirty neat messy soft hard smooth rough wet dry hot cold warm cool fresh stale sweet sour salty
+bitter spicy delicious tasty awful yucky loud quiet noisy silent dark bright colorful plain simple complex
+easy difficult hard possible impossible important necessary true false real fake right wrong correct
+incorrect safe dangerous lucky unlucky comfortable uncomfortable convenient perfect terrible awful good
+# common grammar words
+don't doesn't didn't isn't aren't wasn't weren't hasn't haven't hadn't won't wouldn't can't couldn't
+shouldn't mustn't i'm you're he's she's it's we're they're i've you've we've they've i'll you'll he'll
+she'll we'll they'll i'd you'd he'd she'd we'd they'd let's what's who's where's when's why's how's
+there's here's that's gonna wanna gotta kinda sorta
+a lot of course of course thank you thanks please sorry excuse me hello hi hey goodbye bye see you good
+morning good night good afternoon good evening how are you fine ok okay yes no maybe sure certainly
+absolutely definitely probably possibly maybe perhaps unfortunately fortunately luckily sadly really
+actually basically seriously honestly clearly obviously apparently
+# numbers
+zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen
+seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million
+billion first second third fourth fifth sixth seventh eighth ninth tenth last next
+# days / months
+monday tuesday wednesday thursday friday saturday sunday january february march april may june july august
+september october november december weekend weekday
+# countries / languages
+america american england english france french spain spanish germany german italy italian morocco moroccan
+tunisia algeria egypt arabic arab darija canada australia india china japan chinese korea africa europe
+asia america london paris new york casablanca marrakech rabat tangier
+# tech words
+computer phone laptop tablet internet website app application software program code data file email message
+text call message video photo picture camera screen keyboard mouse charger battery wifi password account
+social media network online offline download upload update install uninstall delete save open close
+# verbs everyday more
+worry worried worries relax relaxed relaxing enjoy enjoyed enjoying hate hated hating love loved loving
+like liked liking prefer preferred preferring want wanted need needed try tried decide decided deciding
+choose chose choosing plan planned planning hope hoped hoping wish wished wishing remember remembered
+forget forgot forgotten forgetting learn learned learning teach taught teaching study studied studying
+answer answered answering explain explained explaining ask asked telling say say
+wash washed washing clean cleaned cleaning cook cooked cooking bake baked baking cut cut cutting
+open opened opening close closed closing lock locked locking fix fixed fixing repair repaired repairing
+drive drove driving ride rode riding fly flew flying sail sailed sailing arrive arrived arriving depart
+departed leaving enter entered entering exit exited exiting climb climbed climbing jump jumped jumping
+swim swim dive diving skate skating ski skiing exercise exercised exercising run jog jogging walk hike
+hiking climb rest rested resting relax laugh laughed laughing cry cried crying smile smiled smiling
+frown frowned frowning shout shouted shouting whisper whispered whispering talk talked talking chat
+chatted chatting discuss discussed discussing argue argued arguing agree agreed agreeing disagree
+disagreeing promise promised promising lie lied lying tell telling said saying
+borrow borrowed borrowing lend lent lending return returned returning send received receiving receiving
+receive accept accepted accepting refuse refused refusing invite invited inviting visit visited visiting
+call called calling text texted texting reply replied replying answer answered answering
+start began begin end ended ending finish finished finishing complete completed completing
+help helped help save saved saving lose lost losing win won winning beat beaten losing
+mistake mistakes error errors typo typos spelling grammar punctuation sentence paragraph word words
+correct correction corrected autocorrect fix fixed fixed fixed
+# verbes et mots dictée courants manquants
+wait waits waiting waited hope hopes hoping hope believes believe arriving arrive arrives
+celebrate celebrating celebrate plan plans planning promise promises promising allow allows
+allowed expect expects expecting describe describes described explain explains explained
+remember remembers remembering forget forgets forgetting listen listens listening watch
+watches watching buy buys buying bring brings bringing wear wears wearing wash washes washing
+meet meets meeting join joins joining share shares sharing care cares caring laugh laughs
+laughing smile smiles smiling cry cries crying shout shouting whisper whispering
+mistakes fix
