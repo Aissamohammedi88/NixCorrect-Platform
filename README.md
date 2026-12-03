@@ -60,3 +60,20 @@ Le projet a subi une batterie de tests rigoureux pour garantir sa stabilité :
 - **Dépendance Vocale** : La dictée utilise l'API Web Speech du navigateur. Elle nécessite donc **Chrome ou Edge** et une connexion internet pour le moteur de reconnaissance vocale. La correction textuelle, elle, reste 100% offline.
 - **Dictionnaires** : Le moteur ne "devine" pas les mots inconnus en Darija pour éviter les erreurs ; l'usage de lettres arabes est recommandé pour une précision maximale.
 - **Extensibilité** : Les dictionnaires peuvent être enrichis manuellement en ajoutant des mots (un par ligne) dans les fichiers `data/*.txt`.
+voici comment lancer rapidement cd "$HOME/NixCorrect"
+
+# 1. Déplacer les fichiers du sous-dossier vers la racine de NixCorrect
+mv NixCorrect-Platform/* . 2>/dev/null || true
+
+# 2. Afficher les instructions officielles de ton petit frère
+echo "=== LISEZMOI ==="
+cat LISEZMOI.txt 2>/dev/null || cat README* 2>/dev/null || true
+
+# 3. Exécuter les tests du moteur
+echo -e "\n=== TESTS DU MOTEUR ==="
+python3 test_corrector.py 2>/dev/null || python3 tests/test_corrector.py 2>/dev/null || true
+
+# 4. Lancer l'application
+echo -e "\n=== DÉMARRAGE DE NIXCORRECT ==="
+chmod +x start.sh 2>/dev/null || true
+./start.sh
